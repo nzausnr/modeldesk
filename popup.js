@@ -1,7 +1,7 @@
 // ModelDesk — popup.js
 // Flow: 1) Google sign-in gate (first visit only)  2) Survey popup (once per session)
 
-const W3F_KEY   = 'edda75a2-32f2-40d3-bf3d-753b9de10bef';
+const POPUP_FORM_KEY   = 'edda75a2-32f2-40d3-bf3d-753b9de10bef';
 const SEEN_KEY  = 'md_popup_v2';       // survey popup already shown
 const AUTH_KEY  = 'md_authed';         // user has signed in at least once
 const GOOGLE_SIGN_IN_GATE_ENABLED = false; // Set to true to restore the forced Google sign-in gate.
@@ -119,7 +119,7 @@ function buildPopup() {
       </div>
       
       <form class="mdp-form" id="mdpForm">
-        <input type="hidden" name="access_key" value="${W3F_KEY}">
+        <input type="hidden" name="access_key" value="${POPUP_FORM_KEY}">
         <input type="hidden" name="user_email" value="">
         <input type="hidden" name="subject" id="mdpSubject" value="New ModelDesk enquiry">
         <input type="hidden" name="topic" id="mdpTopic">
